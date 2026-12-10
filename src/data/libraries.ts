@@ -34,6 +34,20 @@ export const libraries: Library[] = [
     link: "https://github.com/maku85/mongoose-currency-convert-ecb",
   },
   {
+    name: "mongoose-atomic-counter",
+    installCommand: "npm install mongoose-atomic-counter",
+    description:
+      "Mongoose 8/9 plugin for atomic auto-increment and sequence fields: scoped counters, yearly/monthly/daily reset, formatted numbers, insertMany and transactions.",
+    link: "https://github.com/maku85/mongoose-atomic-counter",
+  },
+  {
+    name: "mongoose-mpath",
+    installCommand: "npm install mongoose-mpath",
+    description:
+      "Mongoose plugin for tree hierarchy using the materialized path pattern.",
+    link: "https://github.com/maku85/mongoose-mpath",
+  },
+  {
     name: "awilix-graph",
     installCommand: "npm install awilix-graph",
     description:
