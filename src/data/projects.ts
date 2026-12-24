@@ -18,6 +18,24 @@ export const projects: Project[] = [
     buttonHref: "https://github.com/maku85/procura",
   },
   {
+    imageUrl: "/projects/packsmith.webp",
+    name: "packsmith",
+    description:
+      "Agent skill: describe a theme to your coding agent and get a coherent low-poly 3D asset pack as .glb files, ready for Godot and other engines.",
+    buttonLabel: "View site",
+    buttonIcon: null,
+    buttonHref: "https://maku85.github.io/packsmith/",
+  },
+  {
+    imageUrl: "/projects/the-office.webp",
+    name: "The Office",
+    description:
+      "A local AI office: LLM agents plan, build and review software together, drawn live as an isometric office.",
+    buttonLabel: "View on GitHub",
+    buttonIcon: null,
+    buttonHref: "https://github.com/maku85/the-office",
+  },
+  {
     imageUrl: "/projects/rowseven.webp",
     name: "Row Seven",
     description:
@@ -59,5 +77,14 @@ export const projects: Project[] = [
     buttonLabel: "View site",
     buttonIcon: null,
     buttonHref: "https://thecardclub.netlify.app/",
+  },
+  {
+    imageUrl: "/projects/glowbeat.webp",
+    name: "Glowbeat",
+    description:
+      "Loop-based dance music maker in the browser: drag loops onto tracks, write melodies in the piano roll and export WAV.",
+    buttonLabel: "View site",
+    buttonIcon: null,
+    buttonHref: "https://maku85.github.io/glow-beat/",
   },
 ];
