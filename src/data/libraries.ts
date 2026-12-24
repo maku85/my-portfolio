@@ -44,7 +44,7 @@ export const libraries: Library[] = [
     name: "mongoose-mpath",
     installCommand: "npm install mongoose-mpath",
     description:
-      "Mongoose plugin for tree hierarchy using the materialized path pattern.",
+      "Mongoose plugin for tree hierarchy using the materialized path pattern. Created by Viktor Persson in 2017, maintained by me since 2026.",
     link: "https://github.com/maku85/mongoose-mpath",
   },
   {
