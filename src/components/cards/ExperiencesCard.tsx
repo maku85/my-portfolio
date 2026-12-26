@@ -19,7 +19,7 @@ export default function ExperiencesCard() {
     >
       <ul className="list-disc list-inside text-gray-700 dark:text-blue-200 mt-2">
         {experiences.map((exp) => (
-          <li key={exp.role}>
+          <li key={exp.company}>
             <span className="font-semibold text-primary">{exp.role}</span> -{" "}
             {exp.company} ({exp.period})
             <br />
