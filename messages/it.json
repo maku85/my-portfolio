@@ -151,7 +151,7 @@
   "LibrariesCard": {
     "title": "Le mie librerie npm",
     "subtitle": "Pacchetti pubblicati",
-    "text": "Scopri e installa le librerie npm che ho sviluppato e pubblicato.",
+    "text": "Scopri e installa le librerie npm che pubblico e mantengo.",
     "buttonLabel": "Vai alle librerie"
   },
   "NpmProjectsPage": {
